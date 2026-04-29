@@ -1,0 +1,14 @@
+{
+  "name": "Jobright Autofill — 1.8.0 Ultimate Edition",
+  "version": "1.8.0",
+  "version_name": "1.8.0 Ultimate Edition",
+  "built_at": "2026-04-29T21:49:18Z",
+  "base": "Jobright Autofill Version 1.8.0 Last updated 2026-04-27",
+  "ui_layer": "WORK'N-27.5 (v1.5.4 Ultimate Edition)",
+  "ua_enhancement": "v11.1",
+  "notes": [
+    "build/ is the loadable Chrome unpacked extension.",
+    "_metadata/verified_contents.json from upstream was removed (blocks Load unpacked).",
+    "hiring.cafe added to exclude_matches to stop Page Unresponsive freezes."
+  ]
+}
