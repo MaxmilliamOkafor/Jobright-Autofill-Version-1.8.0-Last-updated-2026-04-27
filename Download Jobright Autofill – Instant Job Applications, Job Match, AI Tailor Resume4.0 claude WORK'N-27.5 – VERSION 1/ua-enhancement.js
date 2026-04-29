@@ -1,9 +1,12 @@
-// === ULTIMATE AUTOFILL ENHANCEMENT v11.0 (Jobright v1.5.4) ===
-// Ultimate Edition: AI-level knockout intelligence, 500+ pre-seeded ATS responses,
+// === ULTIMATE AUTOFILL ENHANCEMENT v11.1 (Jobright v1.8.0) ===
+// Ultimate Edition rebased on Jobright Autofill 1.8.0 (2026-04-27): keeps the
+// preferred WORK'N-27.5 UI/UX layer on top of the new 1.8.0 bundles.
+// Features: AI-level knockout intelligence, 500+ pre-seeded ATS responses,
 // STAR-format behavioral answers, resume keyword optimizer, smart cover-letter generator,
 // 150+ ATS platforms (Paradox/Olivia, Phenom chatbot, Beamery, HireVue chat, ModernHire),
 // Shadow DOM + iframe traversal, synonym-aware field matching, interview-boost scoring.
 // Core: Accuracy-first deliberate pacing, verification passes, freeze-proof error handling.
+// Eligibility-gated: stays inert on non-job sites (e.g. hiring.cafe) to avoid freezes.
 (function () {
   'use strict';
   const LOG = (...a) => console.log('[UA]', ...a);
